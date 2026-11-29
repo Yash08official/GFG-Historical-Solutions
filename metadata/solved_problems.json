@@ -1,5 +1,5 @@
 {
-  "total_count": 736,
+  "total_count": 759,
   "user_handle": "yashwasankar008",
   "archive_repository": "https://github.com/Yash08official/GFG-Historical-Solutions",
   "export_timestamp": "2026-11-05T15:52:00+05:30",
@@ -10433,7 +10433,398 @@
       "solution_sha256": [
         "237a5a34cbcadca2ba76b071b918d9c0d3e161c0b530e0eed8df3a03e8e1063a"
       ]
+    },
+    {
+      "problem_id": "913858",
+      "title": "Minimum Edges Between Two Vertices",
+      "slug": "minimum-number-of-edges-between-two-vertices",
+      "difficulty": "Easy",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:12:34",
+      "official_url": "https://www.geeksforgeeks.org/problems/minimum-number-of-edges-between-two-vertices/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Easy/minimum-number-of-edges-between-two-vertices/Solution.java"
+      ],
+      "solution_sha256": [
+        "bf1b7d70fb0f742455c0a2f40387cce39fc55a70aed3179a65cd4198cfa3a485"
+      ]
+    },
+    {
+      "problem_id": "899400",
+      "title": "Shortest Substring Containing all Vowels",
+      "slug": "shortest-substring-containing-all-vowels",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:17:36",
+      "official_url": "https://www.geeksforgeeks.org/problems/shortest-substring-containing-all-vowels/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/shortest-substring-containing-all-vowels/Solution.java"
+      ],
+      "solution_sha256": [
+        "ee4f241dee4fcb1e61b1859847b779a4465d5a8fc1251dfbdd088b571ce2a993"
+      ]
+    },
+    {
+      "problem_id": "712601",
+      "title": "Minimum Swaps to Group 1s in Circular",
+      "slug": "minimum-swaps-required-to-group-all-1s-together-ii",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:18:47",
+      "official_url": "https://www.geeksforgeeks.org/problems/minimum-swaps-required-to-group-all-1s-together-ii/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/minimum-swaps-required-to-group-all-1s-together-ii/Solution.java"
+      ],
+      "solution_sha256": [
+        "580e333d27da5b7b097d31fee0d7e9020a66287142f2974f0e6e2fb63fb4e1ca"
+      ]
+    },
+    {
+      "problem_id": "883232",
+      "title": "Minimum Removals for Target Sum",
+      "slug": "minimum-removals-for-target-sum",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:21:36",
+      "official_url": "https://www.geeksforgeeks.org/problems/minimum-removals-for-target-sum/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/minimum-removals-for-target-sum/Solution.java"
+      ],
+      "solution_sha256": [
+        "cf2d64cdcb7a900f162b1eaa21941be3afe0d78e5756e00b21fe4840c7f171e9"
+      ]
+    },
+    {
+      "problem_id": "871687",
+      "title": "Three Sum",
+      "slug": "three-sum",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:22:34",
+      "official_url": "https://www.geeksforgeeks.org/problems/three-sum/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/three-sum/Solution.java"
+      ],
+      "solution_sha256": [
+        "426307786ffcba13d8aff69dc9212fdd8f20d11e79a1b4f9d0cb536928b5a593"
+      ]
+    },
+    {
+      "problem_id": "702762",
+      "title": "Subarrays Covering All Distinct",
+      "slug": "equivalent-sub-arrays3731",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:23:41",
+      "official_url": "https://www.geeksforgeeks.org/problems/equivalent-sub-arrays3731/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/equivalent-sub-arrays3731/Solution.java"
+      ],
+      "solution_sha256": [
+        "5b095fe48981a3e693345e6aa056bc9940c5b7a4a36f8253b6a33181e21ad5c7"
+      ]
+    },
+    {
+      "problem_id": "712194",
+      "title": "Maximum point you can obtain from cards",
+      "slug": "maximum-point-you-can-obtain-from-cards",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:24:41",
+      "official_url": "https://www.geeksforgeeks.org/problems/maximum-point-you-can-obtain-from-cards/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/maximum-point-you-can-obtain-from-cards/Solution.java"
+      ],
+      "solution_sha256": [
+        "46b3b0c82c1bac3cabf28f1c776481d47bb7d2b8bdaf75779f244dc53bb9169c"
+      ]
+    },
+    {
+      "problem_id": "712151",
+      "title": "Binary subarray sum",
+      "slug": "binary-subarray-with-sum",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:25:38",
+      "official_url": "https://www.geeksforgeeks.org/problems/binary-subarray-with-sum/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/binary-subarray-with-sum/Solution.java"
+      ],
+      "solution_sha256": [
+        "23c04d5582fe8588bf20ea41131e0b1a7332f318e87707c2622b26684ecdf8bc"
+      ]
+    },
+    {
+      "problem_id": "712195",
+      "title": "Subarrays with K Distinct Integers",
+      "slug": "subarrays-with-k-different-integers",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:27:24",
+      "official_url": "https://www.geeksforgeeks.org/problems/subarrays-with-k-different-integers/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/subarrays-with-k-different-integers/Solution.java"
+      ],
+      "solution_sha256": [
+        "9cddf518654160e8f2f6576efb7e0ed067ccd5a2aa6d3baeceefdad4c47ad4e6"
+      ]
+    },
+    {
+      "problem_id": "714140",
+      "title": "Anagrams in Linked List",
+      "slug": "find-anagrams-in-linked-list--170647",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:30:20",
+      "official_url": "https://www.geeksforgeeks.org/problems/find-anagrams-in-linked-list--170647/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/find-anagrams-in-linked-list--170647/Solution.java"
+      ],
+      "solution_sha256": [
+        "ae5b960624d36f2c624e3fe97287a6c71c951d981b6e6ba53a76c16d628c8907"
+      ]
+    },
+    {
+      "problem_id": "884386",
+      "title": "Subarrays With At Most K Distinct",
+      "slug": "subarrays-with-at-most-k-distinct-integers",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:31:14",
+      "official_url": "https://www.geeksforgeeks.org/problems/subarrays-with-at-most-k-distinct-integers/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/subarrays-with-at-most-k-distinct-integers/Solution.java"
+      ],
+      "solution_sha256": [
+        "883f5af9f73a00d41e8274e90565dc4ffbb64a9a8ecbc6bcdb6dca61dd306889"
+      ]
+    },
+    {
+      "problem_id": "712148",
+      "title": "Count Subarrays with k Odds",
+      "slug": "count-subarray-with-k-odds",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:32:28",
+      "official_url": "https://www.geeksforgeeks.org/problems/count-subarray-with-k-odds/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/count-subarray-with-k-odds/Solution.java"
+      ],
+      "solution_sha256": [
+        "f1cad29e7276d9d15d01d58bc5934de787613bdc64c42f2fe73d8bd3f51c9c47"
+      ]
+    },
+    {
+      "problem_id": "911998",
+      "title": "Longest Subarray Length",
+      "slug": "longest-subarray-length--202010",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:36:43",
+      "official_url": "https://www.geeksforgeeks.org/problems/longest-subarray-length--202010/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/longest-subarray-length--202010/Solution.java"
+      ],
+      "solution_sha256": [
+        "4a46af6b9d88ffdd6845d0332850993c151a885c227a8d1c4255c074d4a09fea"
+      ]
+    },
+    {
+      "problem_id": "906883",
+      "title": "Max Xor Subarray of size K",
+      "slug": "max-xor-subarray-of-size-k",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:37:47",
+      "official_url": "https://www.geeksforgeeks.org/problems/max-xor-subarray-of-size-k/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/max-xor-subarray-of-size-k/Solution.java"
+      ],
+      "solution_sha256": [
+        "876354da9eae8513c5dea56aba6d1ca8abdfd41e5fc15b08a9357e1896bae2c3"
+      ]
+    },
+    {
+      "problem_id": "702699",
+      "title": "Subarrays with Max in Range",
+      "slug": "number-of-subarrays-with-maximum-values-in-given-range5949",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:39:16",
+      "official_url": "https://www.geeksforgeeks.org/problems/number-of-subarrays-with-maximum-values-in-given-range5949/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/number-of-subarrays-with-maximum-values-in-given-range5949/Solution.java"
+      ],
+      "solution_sha256": [
+        "7820cf25ad533cca887603c87dda72f2031377df42371dee9e59b4e05662d1ee"
+      ]
+    },
+    {
+      "problem_id": "706291",
+      "title": "K Length Substrings With k-1 Distinct",
+      "slug": "substrings-of-length-k-with-k-1-distinct-elements",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:40:11",
+      "official_url": "https://www.geeksforgeeks.org/problems/substrings-of-length-k-with-k-1-distinct-elements/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/substrings-of-length-k-with-k-1-distinct-elements/Solution.java"
+      ],
+      "solution_sha256": [
+        "5c637a7852728ceb9fd70948a6650a55cdf019f55ea267b252d4f71b8c3f6abc"
+      ]
+    },
+    {
+      "problem_id": "702727",
+      "title": "Longest Span in two Binary Arrays",
+      "slug": "longest-span-with-same-sum-in-two-binary-arrays5142",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:42:06",
+      "official_url": "https://www.geeksforgeeks.org/problems/longest-span-with-same-sum-in-two-binary-arrays5142/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/longest-span-with-same-sum-in-two-binary-arrays5142/Solution.java"
+      ],
+      "solution_sha256": [
+        "bfe3aab820075f291239722b498e1e50c9fa3df4b148b6c127e71e675395057a"
+      ]
+    },
+    {
+      "problem_id": "703363",
+      "title": "Max Sum Subarray of Size at least K",
+      "slug": "largest-sum-subarray-of-size-at-least-k3121",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:43:21",
+      "official_url": "https://www.geeksforgeeks.org/problems/largest-sum-subarray-of-size-at-least-k3121/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/largest-sum-subarray-of-size-at-least-k3121/Solution.java"
+      ],
+      "solution_sha256": [
+        "c131b13c72643f5eebdf475190d3f2af3df3b128c92729ed50658293a8b0d576"
+      ]
+    },
+    {
+      "problem_id": "702781",
+      "title": "Count Occurences of Anagrams",
+      "slug": "count-occurences-of-anagrams5839",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:44:42",
+      "official_url": "https://www.geeksforgeeks.org/problems/count-occurences-of-anagrams5839/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/count-occurences-of-anagrams5839/Solution.java"
+      ],
+      "solution_sha256": [
+        "fae8a445f20c680263ce66dd5eb8737bf63720e3e5188f6376d399687356ccd6"
+      ]
+    },
+    {
+      "problem_id": "703804",
+      "title": "Subarrays Product Less than K",
+      "slug": "count-the-subarrays-having-product-less-than-k1708",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:45:46",
+      "official_url": "https://www.geeksforgeeks.org/problems/count-the-subarrays-having-product-less-than-k1708/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/count-the-subarrays-having-product-less-than-k1708/Solution.java"
+      ],
+      "solution_sha256": [
+        "c10469abd321b163ac42be9a34888e668a29d2c7d3f05fc54005401f5eea0f69"
+      ]
+    },
+    {
+      "problem_id": "703202",
+      "title": "Smallest Window Length with All",
+      "slug": "smallest-distant-window3132",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:46:49",
+      "official_url": "https://www.geeksforgeeks.org/problems/smallest-distant-window3132/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/smallest-distant-window3132/Solution.java"
+      ],
+      "solution_sha256": [
+        "3f89264503a6216f1ce3e60c04f2f54b7d6e927d9c75d7e0c6c3e1cc3fd12867"
+      ]
+    },
+    {
+      "problem_id": "703336",
+      "title": "Minimum Swaps to Group Elements <=  K",
+      "slug": "minimum-swaps-required-to-bring-all-elements-less-than-or-equal-to-k-together4847",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:47:44",
+      "official_url": "https://www.geeksforgeeks.org/problems/minimum-swaps-required-to-bring-all-elements-less-than-or-equal-to-k-together4847/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/minimum-swaps-required-to-bring-all-elements-less-than-or-equal-to-k-together4847/Solution.java"
+      ],
+      "solution_sha256": [
+        "2062866e0066ab6c464c4619788c2ec8c636b17a46de1681ae99cbf10f0edd78"
+      ]
+    },
+    {
+      "problem_id": "702992",
+      "title": "Substrings with K Distinct",
+      "slug": "count-number-of-substrings4528",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-11-29 11:48:56",
+      "official_url": "https://www.geeksforgeeks.org/problems/count-number-of-substrings4528/1",
+      "topic_tags": "",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/count-number-of-substrings4528/Solution.java"
+      ],
+      "solution_sha256": [
+        "ed03ef110e2176a6a8d18cfa4952ac92d2f6872b5635df93de75ce20babd9b92"
+      ]
     }
   ],
-  "last_updated": "2026-11-28 11:09:36"
+  "last_updated": "2026-11-29 11:48:56"
 }
