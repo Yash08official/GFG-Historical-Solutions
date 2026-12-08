@@ -15,14 +15,14 @@ This repository maintains an organized and verified archive of my current GFG to
 
 - **Current GFG Solved Count:** **854** (as reported by my GFG profile)
 - **Detailed Historical Archive:** **769 problem records** are currently indexed in the metadata export
-- **Not Yet Included in Detailed Archive:** **85 problems** (854 current GFG total minus 769 archived records) (submission source code is private on GFG and requires authenticated account access; all metadata, IDs, timestamps, and URLs are cataloged)
+- **Not Yet Included in Detailed Archive:** **85 problems** (854 current GFG total minus 769 archived records)
 - **Audit Verification:** Complete pre-publication audit passed with zero fabricated code and byte-for-byte SHA-256 validation.
 
 ---
 
 ## 📊 Historical Archive Difficulty Breakdown (769 Records)
 
-| Difficulty Tier | Total Problems Solved | Problems with Recovered Code | Metadata & Problem URL Preserved |
+| Difficulty Tier | Historical Archive Records | Records with Recovered Code | Metadata & Problem URL Preserved |
 | :--- | :---: | :---: | :---: |
 | 🔴 **Hard** | **235** | 7 | 235 (100%) |
 | 🟡 **Medium** | **370** | 186 | 370 (100%) |
