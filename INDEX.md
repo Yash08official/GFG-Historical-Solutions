@@ -6,7 +6,7 @@ This index contains **769 detailed historical problem records** from the current
 - **Detailed Historical Records in This Index:** 769 problems
 - **Not Yet Added to This Detailed Index:** 85 problems
 - **Recovered Original Code:** 235 problems (detailed problem directories with original solution code)
-- **Code Unavailable:** 534 problems (authenticated access required on GFG; full metadata & problem statements preserved)
+- **Code Unavailable in Historical Archive:** 534 records (authenticated access required on GFG; metadata and problem links are preserved)
 
 ---
 
