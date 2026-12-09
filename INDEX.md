@@ -1,10 +1,12 @@
-# GeeksforGeeks Master Problem Index (769 Solved Problems)
+# GeeksforGeeks Master Problem Index (854 Current GFG Solved · 769 Archived Records)
 
-This master index catalogs all **769 problems** solved on [GeeksforGeeks](https://www.geeksforgeeks.org/profile/yashwasankar008?tab=overview) by [Yash Wasankar (yashwasankar008)](https://github.com/Yash08official).
+This index contains **769 detailed historical problem records** from the current GFG total of **854 solved problems** on [GeeksforGeeks](https://www.geeksforgeeks.org/profile/yashwasankar008?tab=overview) by [Yash Wasankar (yashwasankar008)](https://github.com/Yash08official).
 
-- **Total Solved:** 769 problems
+- **Current GFG Solved Count:** 854 problems
+- **Detailed Historical Records in This Index:** 769 problems
+- **Not Yet Added to This Detailed Index:** 85 problems
 - **Recovered Original Code:** 235 problems (detailed problem directories with original solution code)
-- **Code Unavailable:** 534 problems (authenticated access required on GFG; full metadata & problem statements preserved)
+- **Code Unavailable in Historical Archive:** 534 records (authenticated access required on GFG; metadata and problem links are preserved)
 
 ---
 
@@ -804,3 +806,5 @@ This master index catalogs all **769 problems** solved on [GeeksforGeeks](https:
 | 43 | `702927` | **Alternative Sorting** | `JAVA` | `2024-10-25` | [Available (1 file)](./Basic/alternative-sorting1311/) | [View on GFG](https://www.geeksforgeeks.org/problems/alternative-sorting1311/1) |
 | 44 | `703322` | **One Odd Occuring** | `JAVA` | `2024-10-18` | [Available (2 files)](./Basic/find-the-odd-occurence4820/) | [View on GFG](https://www.geeksforgeeks.org/problems/find-the-odd-occurence4820/1) |
 | 45 | `700039` | **Length of Linked List** | `JAVA` | `2024-10-14` | [Available (2 files)](./Basic/count-nodes-of-linked-list/) | [View on GFG](https://www.geeksforgeeks.org/problems/count-nodes-of-linked-list/1) |
+
+---
