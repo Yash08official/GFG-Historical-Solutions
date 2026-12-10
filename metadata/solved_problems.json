@@ -1,5 +1,5 @@
 {
-  "total_count": 769,
+  "total_count": 777,
   "user_handle": "yashwasankar008",
   "archive_repository": "https://github.com/Yash08official/GFG-Historical-Solutions",
   "export_timestamp": "2026-11-05T15:52:00+05:30",
@@ -10994,7 +10994,143 @@
       "solution_sha256": [
         "7f40b9f88d5861e0c7c65b92ca51682af0a54b69ca4c8886fcdf70b5de84b91a"
       ]
+    },
+    {
+      "problem_id": "709901",
+      "title": "Longest Possible Route in a Matrix with Hurdles",
+      "slug": "longest-possible-route-in-a-matrix-with-hurdles",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-12-10 19:57:53",
+      "official_url": "https://www.geeksforgeeks.org/problems/longest-possible-route-in-a-matrix-with-hurdles/1",
+      "topic_tags": "Matrix, Backtracking",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/Longest Possible Route in a Matrix with Hurdles/Solution.java"
+      ],
+      "solution_sha256": [
+        "2209a623f812380caf03e20a543ce197d7baaffa9ab7d11c0af2c379e0f28609"
+      ]
+    },
+    {
+      "problem_id": "893380",
+      "title": "Knight's Tour",
+      "slug": "the-knights-tour-problem",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-12-10 19:56:44",
+      "official_url": "https://www.geeksforgeeks.org/problems/the-knights-tour-problem/1",
+      "topic_tags": "Recursion, Backtracking, Puzzles",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/Knight's Tour/Solution.java"
+      ],
+      "solution_sha256": [
+        "a68cfe67eb3512b04d4c6acc81ccb0a04d3adaee12a5099248ee1be41b0210c5"
+      ]
+    },
+    {
+      "problem_id": "704726",
+      "title": "Unique Partitions of a Number",
+      "slug": "unique-partitions1041",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-12-09 21:31:16",
+      "official_url": "https://www.geeksforgeeks.org/problems/unique-partitions1041/1",
+      "topic_tags": "Recursion, Backtracking",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/Unique Partitions of a Number/Solution.java"
+      ],
+      "solution_sha256": [
+        "7e949dd316c30931d9ed165334f82168dff39f420dc918e6e5616066941fe20e"
+      ]
+    },
+    {
+      "problem_id": "709746",
+      "title": "Grid Paths from Top to Bottom Corner",
+      "slug": "find-all-possible-paths-from-top-to-bottom",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-12-09 21:28:57",
+      "official_url": "https://www.geeksforgeeks.org/problems/find-all-possible-paths-from-top-to-bottom/1",
+      "topic_tags": "Backtracking",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/Grid Paths from Top to Bottom Corner/Solution.java"
+      ],
+      "solution_sha256": [
+        "00cc9403b5523e3176ec9ad27cfdda6042146186be0ae8c31256cbae22b6d5eb"
+      ]
+    },
+    {
+      "problem_id": "912450",
+      "title": "Unique K-Number Sum",
+      "slug": "combination-sum-iii--111703",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-12-09 21:27:29",
+      "official_url": "https://www.geeksforgeeks.org/problems/combination-sum-iii--111703/1",
+      "topic_tags": "Backtracking, Arrays, Recursion",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/Unique K-Number Sum/Solution.java"
+      ],
+      "solution_sha256": [
+        "2d7cf8d139979503e46895c89faa6970bab8c09262096d92d08acd5d4c28bc15"
+      ]
+    },
+    {
+      "problem_id": "912451",
+      "title": "Generate Permutations of an array",
+      "slug": "generate-permutations-of-an-array",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-12-09 21:26:13",
+      "official_url": "https://www.geeksforgeeks.org/problems/generate-permutations-of-an-array/1",
+      "topic_tags": "Backtracking, Arrays, Recursion",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/Generate Permutations of an array/Solution.java"
+      ],
+      "solution_sha256": [
+        "fb04bc9038f33fea023df5bdabb5e8b0f2757a2482877128a9f2eebc82f03a41"
+      ]
+    },
+    {
+      "problem_id": "912649",
+      "title": "Equal Partition",
+      "slug": "tug-of-war--122234",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-12-09 21:24:58",
+      "official_url": "https://www.geeksforgeeks.org/problems/tug-of-war--122234/1",
+      "topic_tags": "Backtracking, Arrays, Recursion",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/Equal Partition/Solution.java"
+      ],
+      "solution_sha256": [
+        "37eb830d1267dd2555a380622533e7cafa8c7d25ebbf2260e78e8b762fd4efd8"
+      ]
+    },
+    {
+      "problem_id": "903529",
+      "title": "Maximize Median After k Additions",
+      "slug": "maximize-median-after-k-additions",
+      "difficulty": "Medium",
+      "language": "java",
+      "submission_timestamp": "2026-12-09 21:20:54",
+      "official_url": "https://www.geeksforgeeks.org/problems/maximize-median-after-k-additions/1",
+      "topic_tags": "Binary Search, Mathematics, Arrays, Searching",
+      "code_status": "Available (Live GFG Accepted Submission)",
+      "solution_files": [
+        "Medium/Maximize Median After k Additions/Solution.java"
+      ],
+      "solution_sha256": [
+        "e0eef0b4a6f05badbed3283049424ff65fb3c40ab0be1a8a3ed804fa397141dc"
+      ]
     }
   ],
-  "last_updated": "2026-11-30 13:26:20"
+  "last_updated": "2026-12-10 20:17:00 IST"
 }
