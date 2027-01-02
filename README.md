@@ -1,83 +1,131 @@
-# GeeksforGeeks Historical Solutions Archive
+# GeeksforGeeks Problem-Solving Journey & Historical Solutions Archive
 
-A permanent, independently verified archive of my complete problem-solving journey on [GeeksforGeeks](https://www.geeksforgeeks.org/profile/yashwasankar008?tab=overview).
+A continuously maintained record of my problem-solving journey on [GeeksforGeeks](https://www.geeksforgeeks.org/profile/yashwasankar008?tab=overview), alongside a historical archive of indexed problems and recovered accepted solutions.
 
-[![GFG Profile](https://img.shields.io/badge/GeeksforGeeks-yashwasankar008-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/yashwasankar008?tab=overview)
-[![GitHub Profile](https://img.shields.io/badge/GitHub-Yash08official-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yash08official)
-[![Solved Problems](https://img.shields.io/badge/Total%20Solved-862-brightgreen?style=for-the-badge)](./INDEX.md)
-[![Audit Status](https://img.shields.io/badge/Audit%20Status-PASS%20%28100%25%29-success?style=for-the-badge)](./metadata/FINAL_AUDIT_REPORT.md)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-yashwasankar008-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/yashwasankar008?tab=overview)
+[![GitHub](https://img.shields.io/badge/GitHub-Yash08official-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yash08official)
+[![Live Problems Solved](https://img.shields.io/badge/GFG%20Problems%20Solved-1036-brightgreen?style=for-the-badge)](https://www.geeksforgeeks.org/profile/yashwasankar008?tab=overview)
+[![Coding Score](https://img.shields.io/badge/Coding%20Score-4702-blue?style=for-the-badge)](https://www.geeksforgeeks.org/profile/yashwasankar008?tab=overview)
 
----
-
-## 📌 Overview
-
-This repository maintains an organized and verified archive of my current GFG total of **862 solved problems**. It brings together my historical problem catalog, metadata, official challenge solutions, and verified integrity hashes into a unified, permanent record.
-
-- **Current GFG Solved Count:** **862** (as reported by my GFG profile)
-- **Detailed Historical Archive:** **777 problem records** are currently indexed in the metadata export
-- **Not Yet Included in Detailed Archive:** **85 problems** (862 current GFG total minus 777 archived records)
-- **Audit Verification:** Complete pre-publication audit passed with zero fabricated code and byte-for-byte SHA-256 validation.
+> **Profile snapshot checked:** January 2, 2027  
+> **Important:** GeeksforGeeks profile statistics are live and may change. The historical archive in this repository is a separate, older dataset. The live profile total must not be interpreted as the number of records or source-code folders currently stored here.
 
 ---
 
-## 📊 Historical Archive Difficulty Breakdown (777 Records)
+## Current GeeksforGeeks profile snapshot
 
-| Difficulty Tier | Historical Archive Records | Records with Recovered Code | Metadata & Problem URL Preserved |
-| :--- | :---: | :---: | :---: |
-| 🔴 **Hard** | **235** | 7 | 235 (100%) |
-| 🟡 **Medium** | **378** | 194 | 378 (100%) |
-| 🟢 **Easy** | **119** | 38 | 119 (100%) |
-| ⚪ **Basic** | **45** | 4 | 45 (100%) |
-| **Historical Archive Total** | **777** | **243** | **777 (100%)** |
+The figures below were transcribed from the profile screenshot supplied on January 2, 2027.
+
+| Profile metric | Snapshot value |
+| :--- | ---: |
+| **Problems solved** | **1,036** |
+| Coding score | 4,702 |
+| Current POTD streak | 68 days |
+| Longest streak | 104 days |
+| POTDs solved | 245 |
+| Institute rank | 1 |
+| Articles published | 0 |
+| Followers | 6 |
+| Following | 0 |
+
+### Live profile difficulty breakdown
+
+| Difficulty | Problems solved |
+| :--- | ---: |
+| School | 0 |
+| Basic | 45 |
+| Easy | 124 |
+| Medium | 632 |
+| Hard | 235 |
+| **Total** | **1,036** |
+
+These are **live-profile statistics from the screenshot**, not a recalculation of the repository's historical CSV/JSON archive.
 
 ---
 
-## 💻 Programming Languages Represented
+## Historical repository archive
 
-Across the archived source files:
-- **Java** (`java`): Primary language used for data structures, algorithms, and daily POTD challenges.
-- **JavaScript** (`javascript`): Secondary language implemented across daily challenge solutions.
-- **Python** (`python` / `pandas`): Used for data manipulation, Pandas problem sets, and algorithmic tasks.
-- **C++** (`cpp`): Used for select high-performance submissions and competitive programming problems.
+The repository's exported metadata currently contains **777 historical problem records**. This dataset is not yet a complete mirror of the latest 1,036-problem GFG profile.
+
+| Archive metric | Repository snapshot |
+| :--- | ---: |
+| Detailed records in `INDEX.md` / `solved_problems.csv` / `solved_problems.json` | **777** |
+| Records catalogued in `unavailable_problems.csv` | **534** |
+| Rows in `solution_mapping.csv` | **275** |
+| Problem folders currently present in the difficulty directories | **511** |
+
+### Current repository folder counts
+
+Counts below are based on the top-level problem directories in the Git tree checked on January 2, 2027. They are filesystem counts, not profile totals or unique metadata-record counts.
+
+| Difficulty folder | Problem directories |
+| :--- | ---: |
+| Basic | 4 |
+| Easy | 42 |
+| Medium | 454 |
+| Hard | 11 |
+| **Total** | **511** |
+
+### Archive data files
+
+- [Master historical index](./INDEX.md) — 777 detailed problem records.
+- [Solved problems CSV](./metadata/solved_problems.csv) — structured historical metadata.
+- [Solved problems JSON](./metadata/solved_problems.json) — JSON representation of the historical metadata.
+- [Unavailable problems CSV](./metadata/unavailable_problems.csv) — records for which original submitted code was not recovered in this archive.
+- [Solution mapping CSV](./metadata/solution_mapping.csv) — source-to-archive mapping and SHA-256 fields.
+- [Fetch report](./metadata/FETCH_REPORT.md) — historical export methodology and notes.
+- [Final audit report](./metadata/FINAL_AUDIT_REPORT.md) — audit document from the original export stage.
 
 ---
 
-## 🗂️ Repository Structure
+## Repository structure
 
-```
+```text
 GFG-Historical-Solutions/
-├── README.md                      # Archive documentation & overview
-├── INDEX.md                       # 777 detailed records; current GFG total: 862
-├── Basic/                         # 4 recovered Basic problem folders
-│   └── <problem-slug>/
-│       ├── README.md              # Problem description, constraints & metadata
-│       └── Solution.java / .js    # Original accepted solution code
-├── Easy/                          # 38 recovered Easy problem folders
-├── Medium/                        # 272 Medium solution folders
-├── Hard/                          # 7 recovered Hard problem folders
-└── metadata/                      # Comprehensive export metadata & audit records
-    ├── solved_problems.csv        # 777 historical problem records in CSV
-    ├── solved_problems.json       # 777-record historical structured dataset
-    ├── unavailable_problems.csv   # Historical unavailable-code records
-    ├── solution_mapping.csv       # Audit mapping table with SHA-256 hashes
-    ├── FETCH_REPORT.md            # Data retrieval & discovery technical report
-    └── FINAL_AUDIT_REPORT.md      # Comprehensive 10-point pre-publication audit
+├── README.md
+├── INDEX.md
+├── Basic/                         # 4 problem directories
+├── Easy/                          # 42 problem directories
+├── Medium/                        # 454 problem directories
+├── Hard/                           # 11 problem directories
+└── metadata/
+    ├── solved_problems.csv        # 777 historical records
+    ├── solved_problems.json       # 777 historical records
+    ├── unavailable_problems.csv   # 534 unavailable-code records
+    ├── solution_mapping.csv       # Source/solution mapping
+    ├── FETCH_REPORT.md
+    └── FINAL_AUDIT_REPORT.md
 ```
 
 ---
 
-## 🔍 Data Collection & Integrity Guarantee
+## Languages represented
 
-1. **Zero Fabrication**: No solutions, problem statements, or submission timestamps have been generated or faked.
-2. **Historical Export Integrity**: The source files listed in the historical metadata export retain their recorded SHA-256 hashes.
-3. **Strict Deduplication**: All 777 archived Problem IDs and slugs were verified unique with zero duplicate entries.
-4. **Transparent Audit**: Full details of endpoint discovery, data retrieval methods, and limitation handling are preserved in [`metadata/FINAL_AUDIT_REPORT.md`](./metadata/FINAL_AUDIT_REPORT.md).
+The historical archive contains solutions and metadata for multiple languages, including:
+
+- **Java** — the primary language used for many data-structure, algorithm, and POTD solutions.
+- **JavaScript** — included in selected archived challenge solutions.
+- **C++** — represented in selected historical submissions.
+- **Python** — represented in selected problem-solving and Pandas-related work.
 
 ---
 
-## 🔗 Quick Links
+## Data integrity and interpretation
 
-- 📋 [**Full 777-Record Historical Index**](./INDEX.md)
-- 📊 [**Solved Problems CSV**](./metadata/solved_problems.csv)
-- 📜 [**Pre-Publication Audit Report**](./metadata/FINAL_AUDIT_REPORT.md)
-- 🔍 [**GeeksforGeeks Profile**](https://www.geeksforgeeks.org/profile/yashwasankar008?tab=overview)
+1. **Keep live and historical counts separate.** The 1,036 figure is from the GFG profile screenshot; 777 is the detailed historical metadata record count in this repository.
+2. **Do not infer missing records.** The difference between these values is not automatically a list of missing problems. A fresh authenticated GFG export and reconciliation are needed to identify exact additions.
+3. **Do not infer source-code availability from profile totals.** Directory counts, index rows, metadata rows, and profile totals measure different things.
+4. **Preserve historical audit context.** The audit and fetch reports describe the export state and procedures at their recorded dates. They should not be read as a fresh audit of every file currently in the repository.
+5. **Preserve original solution provenance.** Do not add generated or reconstructed code as though it were an original accepted GFG submission.
+
+---
+
+## Connect
+
+- **GeeksforGeeks:** [yashwasankar008](https://www.geeksforgeeks.org/profile/yashwasankar008?tab=overview)
+- **GitHub:** [Yash08official](https://github.com/Yash08official)
+- **This repository:** [GFG-Historical-Solutions](https://github.com/Yash08official/GFG-Historical-Solutions)
+
+---
+
+*Last documentation refresh: January 2, 2027. The profile snapshot above reflects the supplied screenshot and is not an automated live counter.*
