@@ -1,12 +1,15 @@
-# GeeksforGeeks Master Problem Index (862 Current GFG Solved · 777 Archived Records)
+# GeeksforGeeks Master Historical Problem Index (777 Archived Records)
 
-This index contains **777 detailed historical problem records** from the current GFG total of **862 solved problems** on [GeeksforGeeks](https://www.geeksforgeeks.org/profile/yashwasankar008?tab=overview) by [Yash Wasankar (yashwasankar008)](https://github.com/Yash08official).
+This index contains **777 detailed historical problem records** from an earlier export of [GeeksforGeeks](https://www.geeksforgeeks.org/profile/yashwasankar008?tab=overview) by [Yash Wasankar (yashwasankar008)](https://github.com/Yash08official).
 
-- **Current GFG Solved Count:** 862 problems
-- **Detailed Historical Records in This Index:** 777 problems
-- **Not Yet Added to This Detailed Index:** 85 problems
-- **Recovered Original Code:** 243 problems (detailed problem directories with original solution code)
-- **Code Unavailable in Historical Archive:** 534 records (authenticated access required on GFG; metadata and problem links are preserved)
+> **Profile context (January 2, 2027):** The supplied GFG profile screenshot reports **1,036 problems solved**. This is a live profile snapshot and is separate from the historical records in this index.
+
+- **Live GFG solved count in supplied snapshot:** 1,036 problems
+- **Detailed historical records in this index:** 777 problems
+- **Recovered original code (historical index classification):** 243 problem records
+- **Code unavailable in the historical archive:** 534 records (authenticated access required on GFG; metadata and problem links are preserved)
+
+The difference between the live profile total and this historical index is **not** a verified missing-problem list. A fresh authenticated export is required to identify and add exact new records. The 777 historical rows below are preserved as-is.
 
 ---
 
